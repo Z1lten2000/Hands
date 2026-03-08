@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>30 Дней: Мощные Руки и Пресс</title>
+    <style>
+        /* CSS СТИЛИ */
+        :root {
+            --bg-color: #0f0f0f;
+            --card-bg: #1a1a1a;
+            --accent-color: #00ff88;
+            --text-main: #ffffff;
+            --text-dim: #b3b3b3;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(180deg, #1a1a1a 0%, #0f0f0f 100%);
+            padding: 40px 20px;
+            text-align: center;
+            border-bottom: 2px solid var(--accent-color);
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .stats-bar {
+            display: flex;
+            justify-content: space-around;
+            background: var(--card-bg);
+            padding: 15px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+        }
+
+        .stat-item span {
+            display: block;
+            color: var(--accent-color);
+            font-weight: bold;
+            font-size: 1.2em;
+        }
+
+        h2 {
+            color: var(--accent-color);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            border-left: 4px solid var(--accent-color);
+            padding-left: 15px;
+        }
+
+        .exercise-card {
+            background: var(--card-bg);
+            margin-bottom: 20px;
+            padding: 20px;
+            border-radius: 12px;
+            transition: transform 0.3s;
+            border: 1px solid #333;
+        }
+
+        .exercise-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--accent-color);
+        }
+
+        .ex-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .tag {
+            background: var(--accent-color);
+            color: #000;
+            padding: 4px 10px;
+            border-radius: 5px;
+            font-size: 0.8em;
+            font-weight: bold;
+        }
+
+        .tracker {
+            text-align: center;
+            background: #111;
+            padding: 30px;
+            border-radius: 15px;
+            margin-top: 40px;
+        }
+
+        .progress-circle {
+            font-size: 3em;
+            font-weight: bold;
+            color: var(--accent-color);
+            margin: 20px 0;
+        }
+
+        button {
+            background: var(--accent-color);
+            color: #000;
+            border: none;
+            padding: 15px 30px;
+            font-size: 1em;
+            font-weight: bold;
+            border-radius: 30px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            box-shadow: 0 0 20px var(--accent-color);
+            transform: scale(1.05);
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px;
+            color: var(--text-dim);
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>ПРОГРАММА ТРАНСФОРМАЦИИ</h1>
+    <p>Максимальный результат за 30 дней</p>
+</header>
+
+<div class="container">
+    <div class="stats-bar">
+        <div class="stat-item">Цель<span>Руки + Пресс</span></div>
+        <div class="stat-item">Вес<span>55.6 кг</span></div>
+        <div class="stat-item">Инвентарь<span>Гантель 5кг</span></div>
+    </div>
+
+    <h2>План тренировки (Пн, Ср, Пт)</h2>
+
+    <div class="exercise-card">
+        <div class="ex-header">
+            <h3>1. Алмазные отжимания</h3>
+            <span class="tag">Трицепс</span>
+        </div>
+        <p>Узкая постановка рук, ладони образуют треугольник. Фокус на заднюю часть руки.</p>
+        <strong>4 подхода по 12-15 раз</strong>
+    </div>
+
+    <div class="exercise-card">
+        <div class="ex-header">
+            <h3>2. Медленный подъем на бицепс</h3>
+            <span class="tag">Бицепс</span>
+        </div>
+        <p>Поднимай гантель 1 сек, опускай 3-4 сек. Это критично при малом весе гантели.</p>
+        <strong>4 подхода по 15 раз на каждую руку</strong>
+    </div>
+
+    <div class="exercise-card">
+        <div class="ex-header">
+            <h3>3. Обратные отжимания от стула</h3>
+            <span class="tag">Трицепс</span>
+        </div>
+        <p>Руки на край стула, ноги выпрямлены. Опускайся максимально глубоко.</p>
+        <strong>4 подхода по 20 раз</strong>
+    </div>
+
+    <div class="exercise-card">
+        <div class="ex-header">
+            <h3>4. Упражнение "Молотки"</h3>
+            <span class="tag">Брахиалис</span>
+        </div>
+        <p>Держи гантель как молоток (вертикально). Развивает ширину руки.</p>
+        <strong>4 подхода по 15 раз</strong>
+    </div>
+
+    <div class="exercise-card">
+        <div class="ex-header">
+            <h3>5. Скручивания (Пресс)</h3>
+            <span class="tag">Верх пресса</span>
+        </div>
+        <p>Лежа на коврике, поясница прижата. Поднимай только лопатки.</p>
+        <strong>4 подхода по 25 раз</strong>
+    </div>
+
+    <div class="exercise-card">
+        <div class="ex-header">
+            <h3>6. Подъем ног лежа</h3>
+            <span class="tag">Низ пресса</span>
+        </div>
+        <p>Руки под тазом. Поднимай прямые ноги до угла 90 градусов.</p>
+        <strong>4 подхода по 15-20 раз</strong>
+    </div>
+
+    <div class="tracker">
+        <h2>Твой прогресс</h2>
+        <div class="progress-circle" id="dayDisplay">День 1</div>
+        <p id="motivationText">Начни свою первую тренировку сегодня!</p>
+        <button onclick="nextDay()">Завершить тренировку</button>
+    </div>
+</div>
+
+<footer>
+    <p>Важно: Спи 9 часов и ешь больше белка (яйца, мясо, творог).</p>
+</footer>
+
+<script>
+    /* JS ЛОГИКА */
+    let currentDay = localStorage.getItem('workoutDay') ? parseInt(localStorage.getItem('workoutDay')) : 1;
+    
+    function updateDisplay() {
+        const display = document.getElementById('dayDisplay');
+        const motivation = document.getElementById('motivationText');
+        
+        if (currentDay > 30) {
+            display.innerText = "Готово!";
+            motivation.innerText = "30-дневный цикл завершен. Оцени результат в зеркале!";
+        } else {
+            display.innerText = "День " + currentDay;
+            motivation.innerText = "Осталось тренировок: " + (30 - currentDay);
+        }
+    }
+
+    function nextDay() {
+        if (currentDay <= 30) {
+            currentDay++;
+            localStorage.setItem('workoutDay', currentDay);
+            updateDisplay();
+            alert("Отличная работа! Не забудь поесть в течение 40 минут после тренировки.");
+        }
+    }
+
+    updateDisplay();
+</script>
+
+</body>
+</html>
